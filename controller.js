@@ -190,6 +190,14 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			spoil: 5*60,
 			weight: 0.1,
 			waste: 0
+		},
+
+		'Raw Meat (BloodStalker)': {
+			food: 10,
+			stack: 40,
+			spoil: 10*60,
+			weight: 0.1,
+			waste: 0
 		}
 	}
 	
@@ -378,6 +386,14 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			spoil: 5*60,
 			weight: 0.1,
 			waste: 0
+		},
+
+		'Raw Meat (BloodStalker)': {
+			food: 10,
+			stack: 40,
+			spoil: 10*60,
+			weight: 0.1,
+			waste: 0
 		}
 
 	}
@@ -401,15 +417,15 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 		CrystalWyvern: ['Primal Crystal'],
 		Magmasaur: ['Ambergris', 'Sulfur'],
 		RockDrake: ['Nameless Venom'],
-		BloodStalker: ['Blood Pack', 'Raw Meat (Carrion)', 'Raw Fish Meat (Carrion)'],
+		BloodStalker: ['Blood Pack', 'Raw Meat (BloodStalker)', 'Raw Fish Meat (Carrion)'],
 		Archelon: ['Vegetables (Archelon)','Bio Toxin','Berry (Archelon)'],
 		Enigmasaur: ['Chitin'],
 		Phoenix: ['Sulfur']
 	}
 
-	$scope.foodlist=['Raw Meat', 'Cooked Meat', 'Raw Fish Meat', 'Raw Fish Meat (Carrion)', 'Cooked Fish Meat', 'Mejoberry', 'Berry', 'Vegetables', 'Kibble', 'Rare Flower', 'Chitin', 'Spoiled Meat', 'Wyvern Milk', 'Mutagen', 'Primal Crystal', 'Ambergris', 'Nameless Venom', 'Raw Meat (Carrion)', 'Blood Pack', 'Sulfur','Vegetables (Archelon)','Bio Toxin','Berry (Archelon)'] //Display order
+	$scope.foodlist=['Raw Meat', 'Cooked Meat', 'Raw Fish Meat', 'Raw Fish Meat (Carrion)', 'Cooked Fish Meat', 'Mejoberry', 'Berry', 'Vegetables', 'Kibble', 'Rare Flower', 'Chitin', 'Spoiled Meat', 'Wyvern Milk', 'Mutagen', 'Primal Crystal', 'Ambergris', 'Nameless Venom', 'Raw Meat (Carrion)', 'Raw Meat (BloodStalker)', 'Blood Pack', 'Sulfur','Vegetables (Archelon)','Bio Toxin','Berry (Archelon)'] //Display order
 
-	$scope.foodorder=['Raw Fish Meat', 'Raw Fish Meat (Carrion)', 'Cooked Fish Meat', 'Raw Meat', 'Berry', 'Cooked Meat', 'Mejoberry', 'Vegetables', 'Kibble', 'Rare Flower', 'Chitin', 'Spoiled Meat', 'Wyvern Milk', 'Mutagen', 'Primal Crystal', 'Ambergris', 'Nameless Venom', 'Raw Meat (Carrion)', 'Blood Pack', 'Sulfur','Vegetables (Archelon)','Bio Toxin','Berry (Archelon)'] //In-game order
+	$scope.foodorder=['Raw Fish Meat', 'Raw Fish Meat (Carrion)', 'Cooked Fish Meat', 'Raw Meat', 'Berry', 'Cooked Meat', 'Mejoberry', 'Vegetables', 'Kibble', 'Rare Flower', 'Chitin', 'Spoiled Meat', 'Wyvern Milk', 'Mutagen', 'Primal Crystal', 'Ambergris', 'Nameless Venom', 'Raw Meat (Carrion)', 'Raw Meat (BloodStalker)', 'Blood Pack', 'Sulfur','Vegetables (Archelon)','Bio Toxin','Berry (Archelon)'] //In-game order
 
 	$scope.troughtypes={
 		Normal: 4,
