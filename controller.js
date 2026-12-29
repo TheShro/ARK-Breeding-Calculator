@@ -402,7 +402,9 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 		Magmasaur: ['Ambergris', 'Sulfur'],
 		RockDrake: ['Nameless Venom'],
 		BloodStalker: ['Blood Pack', 'Raw Meat (Carrion)', 'Raw Fish Meat (Carrion)'],
-		Archelon: ['Vegetables (Archelon)','Bio Toxin','Berry (Archelon)']
+		Archelon: ['Vegetables (Archelon)','Bio Toxin','Berry (Archelon)'],
+		Enigmasaur: ['Chitin'],
+		Phoenix: ['Sulfur']
 	}
 
 	$scope.foodlist=['Raw Meat', 'Cooked Meat', 'Raw Fish Meat', 'Raw Fish Meat (Carrion)', 'Cooked Fish Meat', 'Mejoberry', 'Berry', 'Vegetables', 'Kibble', 'Rare Flower', 'Chitin', 'Spoiled Meat', 'Wyvern Milk', 'Mutagen', 'Primal Crystal', 'Ambergris', 'Nameless Venom', 'Raw Meat (Carrion)', 'Blood Pack', 'Sulfur','Vegetables (Archelon)','Bio Toxin','Berry (Archelon)'] //Display order
@@ -716,6 +718,19 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			weight: 350.0
 		},
 
+		Boaratos: { //
+			birthtype: "Gestation",
+			type: "Omnivore",
+			basefoodrate: 0.01,
+			babyfoodrate: 22.95,
+			extrababyfoodrate: 20.0,
+			agespeed: 0.000003,
+			agespeedmult: 1.125,
+			gestationspeed: 0.000035,
+			gestationspeedmult: 1.0,
+			weight: 500.0
+		},
+
 		Brontosaurus: { //
 			birthtype: "Incubation",
 			type: "Herbivore",
@@ -833,6 +848,19 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			weight: 60
 		},
 
+		Cerberax: { //
+			birthtype: "Gestation",
+			type: "Carnivore",
+			basefoodrate: 0.0025,
+			babyfoodrate: 25.5,
+			extrababyfoodrate: 20.0,
+			agespeed: 0.000003,
+			agespeedmult: 0.8,
+			gestationspeed: 0.000035,
+			gestationspeedmult: 0.8,
+			weight: 666.0
+		},
+
 		Chalicotherium: { //
 			birthtype: "Gestation",
 			type: "Herbivore",
@@ -857,6 +885,19 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			eggspeed: 0.005556,
 			eggspeedmult: 6.0,
 			weight: 25
+		},
+
+		Concavenator: { //
+			birthtype: "Incubation",
+			type: "Carnivore",
+			basefoodrate: 0.001852,
+			babyfoodrate: 25.5,
+			extrababyfoodrate: 20.0,
+			agespeed: 0.000003,
+			agespeedmult: 2.0,
+			eggspeed: 0.005556,
+			eggspeedmult: 1.0,
+			weight: 325.0
 		},
 
 		Cosmo: { //Carnivore, not Sinomacrops: Chitin is Resource-type and Cosmo lacks the TamedDinoForceConsiderFoodTypes whitelist Sino/Archa have, so troughs and nursing never feed it Chitin
@@ -1181,6 +1222,19 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			weight: 150.0
 		},
 
+		Enigmasaur: { //
+			birthtype: "Incubation",
+			type: "Enigmasaur",
+			basefoodrate: 0.001852,
+			babyfoodrate: 25.5,
+			extrababyfoodrate: 20.0,
+			agespeed: 0.000003,
+			agespeedmult: 2.0,
+			eggspeed: 0.005556,
+			eggspeedmult: 4.5,
+			weight: 300.0
+		},
+
 		Equus: { //
 			birthtype: "Gestation",
 			type: "Herbivore",
@@ -1271,6 +1325,19 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			eggspeed: 0.005556,
 			eggspeedmult: 3.5,
 			weight: 270
+		},
+
+		Gargantar: { //
+			birthtype: "Incubation",
+			type: "Omnivore",
+			basefoodrate: 0.000185,
+			babyfoodrate: 13.0,
+			extrababyfoodrate: 3.0,
+			agespeed: 0.000003,
+			agespeedmult: 1.0,
+			eggspeed: 0.005556,
+			eggspeedmult: 1.0,
+			weight: 950.0
 		},
 
 		Gasbag: { //
@@ -1364,6 +1431,32 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			weight: 70.0
 		},
 		
+		"Grand Tortugar": { //
+			birthtype: "Incubation",
+			type: "Omnivore",
+			basefoodrate: 0.003156,
+			babyfoodrate: 25.5,
+			extrababyfoodrate: 20.0,
+			agespeed: 0.000003,
+			agespeedmult: 1.1947,
+			eggspeed: 0.005556,
+			eggspeedmult: 1.4285,
+			weight: 2250.0
+		},
+
+		Griffin: { //
+			birthtype: "Incubation",
+			type: "Carnivore",
+			basefoodrate: 0.002066,
+			babyfoodrate: 25.5,
+			extrababyfoodrate: 20.0,
+			agespeed: 0.000003,
+			agespeedmult: 1.0,
+			eggspeed: 0.005556,
+			eggspeedmult: 1.7,
+			weight: 280.0
+		},
+
 		Helicoprion: { //
 			birthtype: "Incubation",
 			type: "Carnivore",
@@ -1507,6 +1600,32 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			weight: 500.0
 		},
 		
+		Khoron: { //
+			birthtype: "Incubation",
+			type: "Carnivore",
+			basefoodrate: 0.000185,
+			babyfoodrate: 13.0,
+			extrababyfoodrate: 3.0,
+			agespeed: 0.000003,
+			agespeedmult: 1.0,
+			eggspeed: 0.005556,
+			eggspeedmult: 1.0,
+			weight: 400.0
+		},
+
+		Lumina: { //
+			birthtype: "Incubation",
+			type: "Carnivore",
+			basefoodrate: 0.000185,
+			babyfoodrate: 13.0,
+			extrababyfoodrate: 3.0,
+			agespeed: 0.000003,
+			agespeedmult: 1.0,
+			eggspeed: 0.005556,
+			eggspeedmult: 1.0,
+			weight: 350.0
+		},
+
 		Lymantria: { //
 			birthtype: "Incubation",
 			type: "Herbivore",
@@ -1533,6 +1652,19 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			weight: 90.0
 		},
 		
+		Maeguana: { //
+			birthtype: "Incubation",
+			type: "Omnivore",
+			basefoodrate: 0.01,
+			babyfoodrate: 25.5,
+			extrababyfoodrate: 20.0,
+			agespeed: 0.000003,
+			agespeedmult: 2.0,
+			eggspeed: 0.005556,
+			eggspeedmult: 3.5,
+			weight: 400.0
+		},
+
 		Maewing: { // Maeguana Uses Maewing values
 			birthtype: "Incubation",
 			type: "Carnivore",
@@ -1780,6 +1912,19 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			weight: 200.0
 		},
 		
+		Nanuqo: { //
+			birthtype: "Incubation",
+			type: "Carnivore",
+			basefoodrate: 0.000185,
+			babyfoodrate: 13.0,
+			extrababyfoodrate: 3.0,
+			agespeed: 0.000003,
+			agespeedmult: 1.0,
+			eggspeed: 0.005556,
+			eggspeedmult: 1.0,
+			weight: 575.0
+		},
+
 		Onyc: { //
 			birthtype: "Gestation",
 			type: "Carnivore",
@@ -1962,6 +2107,19 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			weight: 200.0
 		},
 
+		Phoenix: { //
+			birthtype: "Incubation",
+			type: "Phoenix",
+			basefoodrate: 0.002893,
+			babyfoodrate: 25.5,
+			extrababyfoodrate: 20.0,
+			agespeed: 0.000003,
+			agespeedmult: 1.7,
+			eggspeed: 3,
+			eggspeedmult: 1.0,
+			weight: 324.0
+		},
+
 		Plesiosaurus: { //
 			birthtype: "Gestation",
 			type: "Carnivore",
@@ -2027,6 +2185,19 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			weight: 400.0
 		},
 
+		Pyraxus: { //
+			birthtype: "Incubation",
+			type: "Carnivore",
+			basefoodrate: 0.000185,
+			babyfoodrate: 13.0,
+			extrababyfoodrate: 3.0,
+			agespeed: 0.000003,
+			agespeedmult: 1.0,
+			eggspeed: 0.005556,
+			eggspeedmult: 1.0,
+			weight: 515.0
+		},
+
 		Pyromane: { // NEW
 			birthtype: "Gestation",
 			type: "Carnivore",
@@ -2042,6 +2213,19 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 				"Raw Meat": 0.5,
 				"Cooked Meat": 2.0
 			}
+		},
+
+		Qilin: { //
+			birthtype: "Incubation",
+			type: "Herbivore",
+			basefoodrate: 0.000185,
+			babyfoodrate: 13.0,
+			extrababyfoodrate: 3.0,
+			agespeed: 0.000003,
+			agespeedmult: 1.0,
+			eggspeed: 0.005556,
+			eggspeedmult: 1.0,
+			weight: 400.0
 		},
 
 		Quetzalcoatlus: { //
@@ -2199,6 +2383,19 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			gestationspeed: 0.000035,
 			gestationspeedmult: 1.9,
 			weight: 100.0
+		},
+
+		Silvanor: { //
+			birthtype: "Incubation",
+			type: "Herbivore",
+			basefoodrate: 0.000185,
+			babyfoodrate: 13.0,
+			extrababyfoodrate: 3.0,
+			agespeed: 0.000003,
+			agespeedmult: 1.0,
+			eggspeed: 0.005556,
+			eggspeedmult: 1.0,
+			weight: 575.0
 		},
 
 		Sinomacrops: { //
@@ -2396,6 +2593,19 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			weight: 800.0
 		},
 
+		Umbra: { //
+			birthtype: "Incubation",
+			type: "Carnivore",
+			basefoodrate: 0.000185,
+			babyfoodrate: 13.0,
+			extrababyfoodrate: 3.0,
+			agespeed: 0.000003,
+			agespeedmult: 1.0,
+			eggspeed: 0.005556,
+			eggspeedmult: 1.0,
+			weight: 350.0
+		},
+
 		Velonasaur: { //
 			birthtype: "Incubation",
 			type: "Carnivore",
@@ -2420,6 +2630,19 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			gestationspeed: 0.000035,
 			gestationspeedmult: 1.0,
 			weight: 200
+		},
+
+		Vitryon: { //
+			birthtype: "Incubation",
+			type: "Carnivore",
+			basefoodrate: 0.000185,
+			babyfoodrate: 13.0,
+			extrababyfoodrate: 3.0,
+			agespeed: 0.000003,
+			agespeedmult: 1.0,
+			eggspeed: 0.005556,
+			eggspeedmult: 1.0,
+			weight: 450.0
 		},
 
 		Vulture: { //
@@ -2474,6 +2697,19 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			weight: 400.0
 		},
 
+		Xeranox: { //
+			birthtype: "Incubation",
+			type: "Carnivore",
+			basefoodrate: 0.000185,
+			babyfoodrate: 13.0,
+			extrababyfoodrate: 3.0,
+			agespeed: 0.000003,
+			agespeedmult: 1.0,
+			eggspeed: 0.005556,
+			eggspeedmult: 1.0,
+			weight: 550.0
+		},
+
 		Xiphactinus: { //
 			birthtype: "Incubation",
 			type: "Carnivore",
@@ -2511,8 +2747,20 @@ var breedingController=angular.module('breedingControllers', []).controller('bre
 			eggspeed: 0.005556,
 			eggspeedmult: 1.0,
 			weight: 500.0
-		}
+		},
 
+		Zuffin: { //
+			birthtype: "Incubation",
+			type: "Carnivore",
+			basefoodrate: 0.001543,
+			babyfoodrate: 25.5,
+			extrababyfoodrate: 20.0,
+			agespeed: 0.000003,
+			agespeedmult: 3.7,
+			eggspeed: 0.005556,
+			eggspeedmult: 1.0,
+			weight: 200.0
+		}
 	}
 
 	$scope.iterations=0;
